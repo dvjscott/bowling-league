@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Bowling League</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Panel</h1>
+  </header>
+
+  <section id="loginSection">
+    <h2>Login</h2>
+    <input type="password" id="adminPass" placeholder="Enter admin password">
+    <button onclick="login()">Login</button>
+    <p id="loginError" class="error"></p>
+  </section>
+
+  <section id="adminSection" class="hidden">
+    <h2>Edit Schedule</h2>
+    <textarea id="scheduleInput" rows="8" placeholder="Paste CSV: Date,Matchup,Lane"></textarea>
+    <button onclick="updateSchedule()">Save Schedule</button>
+
+    <h2>Edit Standings</h2>
+    <textarea id="standingsInput" rows="6" placeholder="Paste CSV: Team,Wins,Losses"></textarea>
+    <button onclick="updateStandings()">Save Standings</button>
+
+    <h2>Edit Teams</h2>
+    <textarea id="teamsInput" rows="4" placeholder="Paste CSV: TeamName,Captain"></textarea>
+    <button onclick="updateTeams()">Save Teams</button>
+  </section>
+
+  <script src="admin.js"></script>
+</body>
+</html>
